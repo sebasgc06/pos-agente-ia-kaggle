@@ -1,0 +1,242 @@
+[
+  {
+    "ticketId": "TKT-8147010",
+    "fecha": "2026-06-28T21:56:54.701Z",
+    "items": [
+      {
+        "id": "001",
+        "nombre": "Coca-Cola 600ml",
+        "precio": 18.5,
+        "cantidad": 2,
+        "subtotal": 37
+      }
+    ],
+    "total": 37,
+    "metodoPago": "Asistente Virtual"
+  },
+  {
+    "ticketId": "TKT-3055891",
+    "fecha": "2026-06-28T22:05:05.589Z",
+    "items": [
+      {
+        "id": "004",
+        "nombre": "Jabón Zote Rosa",
+        "precio": 22,
+        "cantidad": 3,
+        "subtotal": 66
+      }
+    ],
+    "total": 66,
+    "metodoPago": "Asistente Virtual"
+  },
+  {
+    "ticketId": "TKT-3899250",
+    "fecha": "2026-06-28T22:06:29.925Z",
+    "items": [
+      {
+        "id": "004",
+        "nombre": "Jabón Zote Rosa",
+        "precio": 22,
+        "cantidad": 3,
+        "subtotal": 66
+      }
+    ],
+    "total": 66,
+    "metodoPago": "Asistente Virtual"
+  },
+  {
+    "ticketId": "TKT-7857990",
+    "fecha": "2026-06-28T22:46:25.799Z",
+    "items": [
+      {
+        "id": "004",
+        "nombre": "Jabón Zote Rosa",
+        "precio": 22,
+        "cantidad": 12,
+        "subtotal": 264
+      }
+    ],
+    "total": 264,
+    "metodoPago": "Asistente Virtual"
+  },
+  {
+    "ticketId": "TKT-8539867",
+    "fecha": "2026-06-28T23:20:53.986Z",
+    "items": [
+      {
+        "id": "003",
+        "nombre": "Papas Sabritas Sal 40g",
+        "precio": 17,
+        "cantidad": 1,
+        "subtotal": 17
+      }
+    ],
+    "total": 17,
+    "metodoPago": "Asistente Virtual"
+  },
+  {
+    "ticketId": "TKT-8602703",
+    "fecha": "2026-06-28T23:21:00.270Z",
+    "items": [
+      {
+        "id": "001",
+        "nombre": "Coca-Cola 600ml",
+        "precio": 18.5,
+        "cantidad": 1,
+        "subtotal": 18.5
+      }
+    ],
+    "total": 18.5,
+    "metodoPago": "Asistente Virtual"
+  },
+  {
+    "ticketId": "TKT-0500151",
+    "fecha": "2026-06-28T23:24:10.015Z",
+    "items": [
+      {
+        "id": "006",
+        "nombre": "Galletas Oreo",
+        "precio": 16.5,
+        "cantidad": 10,
+        "subtotal": 165
+      }
+    ],
+    "total": 165,
+    "metodoPago": "Asistente Virtual"
+  },
+  {
+    "ticketId": "TKT-3383320",
+    "fecha": "2026-06-28T23:28:58.332Z",
+    "items": [
+      {
+        "id": "004",
+        "nombre": "Jabón Zote Rosa",
+        "precio": 22,
+        "cantidad": 9,
+        "subtotal": 198
+      }
+    ],
+    "total": 198,
+    "metodoPago": "Asistente Virtual"
+  },
+  {
+    "ticketId": "TKT-7529042",
+    "fecha": "2026-06-29T00:42:32.904Z",
+    "items": [
+      {
+        "id": "003",
+        "nombre": "Papas Sabritas Sal 40g",
+        "precio": 17,
+        "cantidad": 2,
+        "subtotal": 34
+      }
+    ],
+    "total": 34,
+    "metodoPago": "Asistente Virtual"
+  },
+  {
+    "ticketId": "TKT-7655283",
+    "fecha": "2026-06-29T00:42:45.528Z",
+    "items": [
+      {
+        "id": "001",
+        "nombre": "Coca-Cola 600ml",
+        "precio": 18.5,
+        "cantidad": 2,
+        "subtotal": 37
+      }
+    ],
+    "total": 37,
+    "metodoPago": "Asistente Virtual"
+  },
+  {
+    "ticketId": "TKT-2171406",
+    "fecha": "2026-06-29T00:50:17.140Z",
+    "items": [
+      {
+        "id": "005",
+        "nombre": "Agua Ciel 600ml",
+        "precio": 15,
+        "cantidad": 48,
+        "subtotal": 720
+      }
+    ],
+    "total": 720,
+    "metodoPago": "Asistente Virtual"
+  },
+  {
+    "ticketId": "TKT-6983361",
+    "fecha": "2026-06-29T00:58:18.336Z",
+    "items": [
+      {
+        "id": "004",
+        "nombre": "Jabón Zote Rosa",
+        "precio": 22,
+        "cantidad": 10,
+        "subtotal": 220
+      }
+    ],
+    "total": 220,
+    "metodoPago": "Asistente Virtual"
+  },
+  {
+    "ticketId": "TKT-7050506",
+    "fecha": "2026-06-29T00:58:25.050Z",
+    "items": [
+      {
+        "id": "007",
+        "nombre": "frijoles isado 150 gramos",
+        "precio": 20,
+        "cantidad": 20,
+        "subtotal": 400
+      }
+    ],
+    "total": 400,
+    "metodoPago": "Asistente Virtual"
+  },
+  {
+    "ticketId": "TKT-7125208",
+    "fecha": "2026-06-29T00:58:32.520Z",
+    "items": [
+      {
+        "id": "009",
+        "nombre": "Limpiador Fabuloso 1 litro",
+        "precio": 36,
+        "cantidad": 20,
+        "subtotal": 720
+      }
+    ],
+    "total": 720,
+    "metodoPago": "Asistente Virtual"
+  },
+  {
+    "ticketId": "TKT-7196638",
+    "fecha": "2026-06-29T00:58:39.663Z",
+    "items": [
+      {
+        "id": "002",
+        "nombre": "Caja de Dulces de Santa Clara",
+        "precio": 45,
+        "cantidad": 10,
+        "subtotal": 450
+      }
+    ],
+    "total": 450,
+    "metodoPago": "Asistente Virtual"
+  },
+  {
+    "ticketId": "TKT-7247474",
+    "fecha": "2026-06-29T00:58:44.747Z",
+    "items": [
+      {
+        "id": "001",
+        "nombre": "Coca-Cola 600ml",
+        "precio": 18.5,
+        "cantidad": 40,
+        "subtotal": 740
+      }
+    ],
+    "total": 740,
+    "metodoPago": "Asistente Virtual"
+  }
+]
